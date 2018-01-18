@@ -1,0 +1,11 @@
+## "Uygulama içinde hata buldum, nasıl sizlere bildireceğim?"
+Bulduğunuz hatayı veya hataları bize GitHub üzerinde bulunan "Issues(sorunlar)" başlığı altından bildirebilirsiniz.
+
+## "Uygulama için bir önerim var, sizlere nasıl ileteceğim?"
+Uygulama için olan önerilerinizi yine "Issues" başlığı altından bizlere iletebilirsiniz. Bu dizin altında bulunan dosyaların herhangi birinde değişiklik yaptıysanız ve bu branch'e birleştirmek istiyorsanız yeni bir "Pull Request" açabilir onayımız ve isteklerimize göre hareket edebilirsiniz.
+
+## "Uygulama stabil değil, neden?"
+Projemiz hala geliştrilmekte olduğundan sorunlarla karşılaşmanız mümkündür.
+
+## "Bu proje ile kimler ilgileniyor?"
+Bu proje ile "Arda Çebi" ve "Sedat Yetiş" ilgilenmektedir.
